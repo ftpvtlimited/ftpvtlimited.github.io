@@ -166,7 +166,7 @@
       }
     }
       .lock-policy .provider-table { overflow-x: auto; margin: 16px 0; }
-    .lock-policy .provider-table table { width: 100%; border-collapse: collapse; }
+    .lock-policy .provider-table table { width: 100%; min-width: 640px; border-collapse: collapse; }
     .lock-policy .provider-table th, .lock-policy .provider-table td {
       padding: 10px; border: 1px solid #dce3f5; text-align: left; vertical-align: top;
     }
@@ -255,7 +255,7 @@
 <a href="#notifications">9. Notifications and Firebase Cloud Messaging</a>
 <a href="#firebase">10. Firebase Remote Config</a>
 <a href="#advertising">11. Advertising and ad mediation</a>
-<a href="#advertising-partners">12. Advertising partners and privacy policies</a>
+<a href="#advertising-partners">12. Third-Party Services</a>
 <a href="#ump">13. Advertising consent and privacy choices</a>
 <a href="#billing">14. Google Play purchases and subscriptions</a>
 <a href="#support">15. Support and privacy correspondence</a>
@@ -321,16 +321,28 @@
 <p>When an ad is requested, advertising providers can receive your Advertising ID where available, approximate location inferred from your IP address, and ad interactions such as impressions, taps, or video views. They can also process device and app information, diagnostics, and applicable consent signals. These providers use information to select and deliver ads, limit repeated ads, measure performance, and detect fraud or invalid traffic.</p>
 <p>Personalized ads can be shown where permitted by applicable law and your privacy choices. Contextual, non-personalized, and limited ads can still involve information processing for ad delivery, measurement, frequency management, and fraud prevention. <a href="https://developers.google.com/admob/android/privacy/play-data-disclosure">Google Mobile Ads data disclosure</a></p>
 </section>
-<section aria-labelledby="advertising-partners"><h2 id="advertising-partners">12. Advertising partners and privacy policies</h2>
-<p>The providers below describe their data practices and available privacy choices in their own policies. A mediation provider can receive information when its service is used.</p>
-<div class="provider-table"><table><thead><tr><th scope="col">Provider</th><th scope="col">Role</th></tr></thead><tbody>
-<tr><th scope="row">Google AdMob</th><td>Ad delivery, measurement, analytics, and fraud prevention. <a href="https://policies.google.com/privacy">Google Privacy Policy</a></td></tr>
-<tr><th scope="row">AppLovin</th><td>Ad delivery and measurement where enabled through mediation. <a href="https://legal.applovin.com/privacy/">AppLovin Privacy Policy</a></td></tr>
-<tr><th scope="row">Liftoff Monetize (Vungle)</th><td>Ad delivery and measurement where enabled through mediation. <a href="https://liftoff.ai/privacy-policy/">Liftoff Privacy Policy</a></td></tr>
-<tr><th scope="row">Mintegral</th><td>Ad delivery and measurement where enabled through mediation. <a href="https://www.mintegral.com/en/privacy">Mintegral Privacy Policy</a></td></tr>
-<tr><th scope="row">Pangle</th><td>Ad delivery and measurement where enabled through mediation. <a href="https://www.pangleglobal.com/privacy/privacy-policy">Pangle Privacy Policies</a></td></tr>
-<tr><th scope="row">Meta Audience Network</th><td>Ad delivery and measurement where enabled through mediation. <a href="https://www.facebook.com/privacy/policy/">Meta Privacy Policy</a></td></tr>
-</tbody></table></div>
+<section aria-labelledby="advertising-partners"><h2 id="advertising-partners">12. Third-Party Services</h2>
+<p>The table describes third-party services that may process information for Trip Ranker or under their own applicable terms and privacy practices. Which services receive information depends on the features you use and the services enabled in the app.</p>
+<div class="provider-table" role="region" aria-label="Third-party services" tabindex="0">
+<table>
+<thead><tr><th scope="col">Service</th><th scope="col">Purpose</th><th scope="col">Information That May Be Processed</th><th scope="col">Official Privacy Information</th></tr></thead>
+<tbody>
+<tr><th scope="row">Firebase Analytics (where enabled)</th><td>App analytics and usage measurement</td><td>Usage events, app and device information, identifiers, and technical analytics data.</td><td><a href="https://firebase.google.com/support/privacy/">Firebase Privacy and Security</a></td></tr>
+<tr><th scope="row">Firebase Crashlytics (where enabled)</th><td>Crash reporting and error diagnosis</td><td>Crash traces, installation identifiers, app and device information, and diagnostics.</td><td><a href="https://firebase.google.com/support/privacy/">Firebase Privacy and Security</a></td></tr>
+<tr><th scope="row">Firebase Cloud Messaging (where enabled)</th><td>Push notifications and service messages</td><td>Firebase installation ID, notification token, app version, and delivery information.</td><td><a href="https://firebase.google.com/support/privacy/">Firebase Privacy and Security</a></td></tr>
+<tr><th scope="row">Firebase Remote Config (where enabled)</th><td>Remote app settings and feature configuration</td><td>Firebase installation ID and technical configuration requests.</td><td><a href="https://firebase.google.com/support/privacy/">Firebase Privacy and Security</a></td></tr>
+<tr><th scope="row">Google AdMob</th><td>Advertising, measurement, fraud prevention, and security</td><td>IP address, approximate location, app and advertising identifiers, interactions, and diagnostics.</td><td><a href="https://policies.google.com/privacy">Google Privacy Policy</a></td></tr>
+<tr><th scope="row">AppLovin (where enabled)</th><td>Ad delivery, measurement, and fraud prevention</td><td>IP address, advertising or device identifiers, device and app information, and ad impressions, clicks, or other interactions.</td><td><a href="https://legal.applovin.com/privacy/">AppLovin Privacy Policy</a></td></tr>
+<tr><th scope="row">Liftoff Monetize (Vungle) (where enabled)</th><td>Ad delivery, attribution, measurement, and fraud prevention</td><td>IP address, advertising and device identifiers, device and app information, and ad views, clicks, or installs.</td><td><a href="https://liftoff.ai/privacy-policy/">Liftoff Privacy Policy</a></td></tr>
+<tr><th scope="row">Meta Audience Network (where enabled)</th><td>Ad delivery, personalization where permitted, and measurement</td><td>Device or browser information, IP address and other identifiers, and app activity or ad interactions.</td><td><a href="https://www.facebook.com/privacy/policy/">Meta Privacy Policy</a></td></tr>
+<tr><th scope="row">Mintegral (where enabled)</th><td>Ad delivery, measurement, attribution, and fraud prevention</td><td>Advertising or device identifiers, IP address, device and app information, and activity such as ad impressions, clicks, or installs.</td><td><a href="https://www.mintegral.com/en/privacy">Mintegral Privacy Policy</a></td></tr>
+<tr><th scope="row">Pangle (where enabled)</th><td>Ad delivery, personalization where permitted, measurement, and fraud prevention</td><td>Mobile advertising identifiers, IP address, device and app information, and ad interaction or measurement data.</td><td><a href="https://www.pangleglobal.com/privacy/privacy-policy">Pangle Privacy Policies</a></td></tr>
+<tr><th scope="row">Google User Messaging Platform (where enabled)</th><td>Consent collection and privacy-choice management</td><td>Consent status, privacy choices, IP address, and app and device information.</td><td><a href="https://policies.google.com/privacy">Google Privacy Policy</a></td></tr>
+<tr><th scope="row">Google ML Kit (if used)</th><td>On-device machine-learning features</td><td>Feature input is processed on the device. Google may receive technical data related to model delivery and API usage or performance, depending on the API.</td><td><a href="https://developers.google.com/ml-kit/terms">ML Kit Terms and Privacy</a></td></tr>
+<tr><th scope="row">Google Play (where offered)</th><td>Subscription and payment processing</td><td>Account, transaction, purchase, billing, and subscription information.</td><td><a href="https://policies.google.com/privacy">Google Privacy Policy</a></td></tr>
+</tbody>
+</table>
+</div>
 </section>
 <section aria-labelledby="ump"><h2 id="ump">13. Advertising consent and privacy choices</h2>
 <p>Trip Ranker can use Google’s User Messaging Platform (UMP) to display privacy messages, record your selections, and communicate applicable privacy signals for ad requests. If the app displays a Privacy Options control, you can use it to review or change your choices. The availability and timing of these controls can depend on your region and app configuration.</p>
@@ -362,7 +374,7 @@
 </ol>
 <p>The request covers your Trip Ranker account and associated information we hold, such as your account profile, profile photo, and leaderboard entries, where present. Certain records may be retained where required or permitted by law, such as records needed for transactions, security, fraud prevention, or dispute resolution.</p>
 <p>To remove locally stored trips and settings, open Android Settings → Apps → Trip Ranker → Storage → Clear storage. Manage any active subscription separately in Google Play. If a provider holds information independently, you can also use the privacy contact or request process listed in that provider’s policy.</p>
-<div class="actions"><a class="btn deletion-action" href="/trip-ranker/deletion-policy/">Trip Ranker Deletion Policy</a></div>
+<div class="actions"><a class="btn deletion-action" href="/trip-ranker/deletion-policy/">Deletion Instruction</a></div>
 </section>
 <section aria-labelledby="security"><h2 id="security">19. Information security</h2>
 <p>We use reasonable measures intended to protect information from unauthorized access, use, or disclosure. Android provides controls for managing app permissions. Google states that user data collected by the Google Mobile Ads SDK is encrypted in transit using TLS. <a href="https://developers.google.com/admob/android/privacy/play-data-disclosure">Google Mobile Ads data disclosure</a></p>
