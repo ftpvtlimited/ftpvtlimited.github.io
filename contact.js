@@ -183,13 +183,13 @@ window.FT_APPS = [
   },
   {
     "id": "lock-me",
-    "name": "Track your Drive - GPS Tracker",
+    "name": "Trip Ranker",
     "category": "Mobile app",
     "status": "Coming soon",
     "color": "purple",
     "icon": "grid",
     "description": "A new app from FT PVT. LIMITED. More details coming soon.",
-    "intro": "Track your Drive - GPS Tracker is in preparation. Features and store availability will be announced here.",
+    "intro": "Trip Ranker is in preparation. Features and store availability will be announced here.",
     "features": [
       {
         "title": "Coming soon",
@@ -197,7 +197,7 @@ window.FT_APPS = [
       }
     ],
     "privacySummary": "Review the app policy for location access, local settings, permissions and third-party services.",
-    "privacyUrl": "/track-your-drive-gps-tracker/privacy/",
+    "privacyUrl": "/trip-ranker/privacy/",
     "pageUrl": "/lock-me/",
     "termsUrl": "/terms/",
     "storeUrl": "",
