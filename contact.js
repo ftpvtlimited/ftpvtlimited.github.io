@@ -198,7 +198,7 @@ window.FT_APPS = [
     ],
     "privacySummary": "Review the app policy for location access, local settings, permissions and third-party services.",
     "privacyUrl": "/trip-ranker/privacy/",
-    "pageUrl": "/lock-me/",
+    "pageUrl": "/trip-ranker/",
     "termsUrl": "/terms/",
     "storeUrl": "",
     "appStoreUrl": ""

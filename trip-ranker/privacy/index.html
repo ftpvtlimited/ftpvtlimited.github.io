@@ -40,7 +40,7 @@
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="/style.css?v=20261002">
 
-  <script src="/contact.js?v=20261202-trip-ranker" defer></script>
+  <script src="/contact.js?v=20261203-trip-ranker" defer></script>
   <script src="/script.js?v=20261002" defer></script>
 
   <style>
@@ -209,7 +209,7 @@
         <nav class="breadcrumb" aria-label="Breadcrumb">
           <a href="/">Home</a>
           <span aria-hidden="true">/</span>
-          <a href="/lock-me/" data-app-name="lock-me">Trip Ranker</a>
+          <a href="/trip-ranker/" data-app-name="lock-me">Trip Ranker</a>
           <span aria-hidden="true">/</span>
           <span aria-current="page">Privacy Policy</span>
         </nav>
@@ -228,7 +228,7 @@
 
         <div class="policy-details">
           <span><strong>Publisher:</strong> FT PVT. LIMITED</span>
-          <span><strong>Last updated:</strong> 2 December 2026</span>
+          <span><strong>Last updated:</strong> 3 December 2026</span>
           <span>
             <strong>Privacy and account deletion email:</strong>
             <a href="mailto:kcorporation70@gmail.com">
@@ -246,7 +246,7 @@
         <nav aria-label="Privacy policy contents">
 <a href="#introduction">1. About this privacy policy</a>
 <a href="#information">2. Information we process</a>
-<a href="#location">3. GPS tracking, location, and camera permissions</a>
+<a href="#location">3. GPS tracking and location permissions</a>
 <a href="#mapbox">4. Maps and online map services</a>
 <a href="#local-storage">5. Information stored on your device</a>
 <a href="#network">6. Internet and network access</a>
@@ -273,7 +273,7 @@
 
       <article class="legal-body">
 <section aria-labelledby="introduction"><h2 id="introduction">1. About this privacy policy</h2>
-<p>FT PVT. LIMITED publishes Trip Ranker. This policy explains how the app and its service providers use information when you record drives, set up a profile, sign in, use online features, or contact us. It also explains how to manage Android permissions, make advertising privacy choices, and request account deletion.</p>
+<p>FT PVT. LIMITED publishes Trip Ranker and is the controller of personal information for the processing described in this policy where the GDPR applies. This policy explains how the app and its service providers use information when you record drives, set up a profile, sign in, use online features, or contact us. It also explains how to manage Android permissions, make advertising privacy choices, and request account deletion.</p>
 </section>
 <section aria-labelledby="information"><h2 id="information">2. Information we process</h2>
 <p>The information processed depends on the features you use, your permissions and privacy choices, your region, and the services enabled in the app.</p>
@@ -287,17 +287,16 @@
 <li>Purchases and support. Where paid features are offered, purchase information can include a product identifier, purchase token, and transaction or subscription status. If you contact us, we receive the information you choose to send.</li>
 </ul>
 </section>
-<section aria-labelledby="location"><h2 id="location">3. GPS tracking, location, and camera permissions</h2>
-<p>Trip Ranker requests Android location permission to record a route and calculate trip information such as distance and speed. Depending on your device, Android can offer Precise, Approximate, While using the app, or Only this time.</p>
-<p>You can decline location access and continue browsing the app. Recording a route requires location access. Approximate location can reduce tracking accuracy. To change your choice, open Android Settings → Apps → Trip Ranker → Permissions → Location.</p>
-<p>If you choose to take a profile photo and Android asks for camera access, you can decline. You can review any camera permission listed for Trip Ranker under Android Settings → Apps → Trip Ranker → Permissions.</p>
+<section aria-labelledby="location"><h2 id="location">3. GPS tracking and location permissions</h2>
+<p>Trip Ranker requests Android location permission when you use route recording. It processes location readings to record your route and calculate information such as distance and speed. Android may offer approximate or precise location and may let you grant access while using the app or only this time.</p>
+<p>You can browse the app without granting location access. To record a route, grant location access and start a recording. Approximate location can reduce tracking accuracy. You can change your choice under Android Settings → Apps → Trip Ranker → Permissions → Location.</p>
 </section>
 <section aria-labelledby="mapbox"><h2 id="mapbox">4. Maps and online map services</h2>
-<p>Trip Ranker can load online maps to display trip and route information. When the app requests online map content, the service providing that content may receive your IP address and technical information needed to respond to the request.</p>
+<p>Trip Ranker requests map tiles from OpenStreetMap to show maps and route information. The OpenStreetMap Foundation can receive your IP address, the requested tile identifiers and technical request information. The tiles requested can reveal the area displayed on the map. See the <a href="https://osmfoundation.org/wiki/Privacy_Policy">OpenStreetMap Foundation Privacy Policy</a>.</p>
 </section>
 <section aria-labelledby="local-storage"><h2 id="local-storage">5. Information stored on your device</h2>
-<p>Trip Ranker can keep preferences, settings, and trip information on your device so you can use them again. Locally stored information can remain until you remove it through an available app control, clear the app’s storage, or uninstall the app.</p>
-<p>Clearing app storage resets local app data and can remove saved trips and preferences. Account data held online is handled through the request process in Section <a href="#deletion">18</a>.</p>
+<p>Trip Ranker saves recorded drives, settings and preferences on your device so you can view them again. Clearing app storage or uninstalling may remove local trips and preferences.</p>
+<p>If you sign in and join the leaderboard, Trip Ranker stores leaderboard information online. Ranking uses your driving score and groups drivers by country and driver type. Other drivers can see your profile picture and leaderboard scores. Online account and leaderboard information is handled separately from the local copy of your drives. See <a href="#deletion">Section 18</a> to request deletion of information held online.</p>
 </section>
 <section aria-labelledby="network"><h2 id="network">6. Internet and network access</h2>
 <p>Trip Ranker uses internet access for online features such as maps, sign-in, advertising, privacy messages, Firebase services, and Google Play purchases. The app can check whether a network is available before using an online feature. Services that respond to network requests may receive your IP address and other technical information needed for the request.</p>
@@ -327,8 +326,12 @@
 <table>
 <thead><tr><th scope="col">Service</th><th scope="col">Purpose</th><th scope="col">Information That May Be Processed</th><th scope="col">Official Privacy Information</th></tr></thead>
 <tbody>
+<tr><th scope="row">Google Sign-In</th><td>Optional sign-in with a Google account</td><td>Google account identifier and basic profile details used to sign in.</td><td><a href="https://policies.google.com/privacy">Google Privacy Policy</a></td></tr>
+<tr><th scope="row">Firebase Authentication</th><td>Authenticate signed-in users and manage sessions</td><td>Account identifiers, sign-in credentials or tokens used by the service, and technical information such as IP address.</td><td><a href="https://firebase.google.com/support/privacy/">Firebase Privacy and Security</a></td></tr>
+<tr><th scope="row">Cloud Firestore</th><td>Store and retrieve online information for account and leaderboard features</td><td>Account-linked records and leaderboard information when those features are used.</td><td><a href="https://firebase.google.com/support/privacy/">Firebase Privacy and Security</a></td></tr>
+<tr><th scope="row">OpenStreetMap Foundation</th><td>Serve map tiles for trip and route maps</td><td>IP address, tile identifiers for the area displayed, and technical request information.</td><td><a href="https://osmfoundation.org/wiki/Privacy_Policy">OpenStreetMap Foundation Privacy Policy</a></td></tr>
+
 <tr><th scope="row">Firebase Analytics (where enabled)</th><td>App analytics and usage measurement</td><td>Usage events, app and device information, identifiers, and technical analytics data.</td><td><a href="https://firebase.google.com/support/privacy/">Firebase Privacy and Security</a></td></tr>
-<tr><th scope="row">Firebase Crashlytics (where enabled)</th><td>Crash reporting and error diagnosis</td><td>Crash traces, installation identifiers, app and device information, and diagnostics.</td><td><a href="https://firebase.google.com/support/privacy/">Firebase Privacy and Security</a></td></tr>
 <tr><th scope="row">Firebase Cloud Messaging (where enabled)</th><td>Push notifications and service messages</td><td>Firebase installation ID, notification token, app version, and delivery information.</td><td><a href="https://firebase.google.com/support/privacy/">Firebase Privacy and Security</a></td></tr>
 <tr><th scope="row">Firebase Remote Config (where enabled)</th><td>Remote app settings and feature configuration</td><td>Firebase installation ID and technical configuration requests.</td><td><a href="https://firebase.google.com/support/privacy/">Firebase Privacy and Security</a></td></tr>
 <tr><th scope="row">Google AdMob</th><td>Advertising, measurement, fraud prevention, and security</td><td>IP address, approximate location, app and advertising identifiers, interactions, and diagnostics.</td><td><a href="https://policies.google.com/privacy">Google Privacy Policy</a></td></tr>
@@ -338,7 +341,6 @@
 <tr><th scope="row">Mintegral (where enabled)</th><td>Ad delivery, measurement, attribution, and fraud prevention</td><td>Advertising or device identifiers, IP address, device and app information, and activity such as ad impressions, clicks, or installs.</td><td><a href="https://www.mintegral.com/en/privacy">Mintegral Privacy Policy</a></td></tr>
 <tr><th scope="row">Pangle (where enabled)</th><td>Ad delivery, personalization where permitted, measurement, and fraud prevention</td><td>Mobile advertising identifiers, IP address, device and app information, and ad interaction or measurement data.</td><td><a href="https://www.pangleglobal.com/privacy/privacy-policy">Pangle Privacy Policies</a></td></tr>
 <tr><th scope="row">Google User Messaging Platform (where enabled)</th><td>Consent collection and privacy-choice management</td><td>Consent status, privacy choices, IP address, and app and device information.</td><td><a href="https://policies.google.com/privacy">Google Privacy Policy</a></td></tr>
-<tr><th scope="row">Google ML Kit (if used)</th><td>On-device machine-learning features</td><td>Feature input is processed on the device. Google may receive technical data related to model delivery and API usage or performance, depending on the API.</td><td><a href="https://developers.google.com/ml-kit/terms">ML Kit Terms and Privacy</a></td></tr>
 <tr><th scope="row">Google Play (where offered)</th><td>Subscription and payment processing</td><td>Account, transaction, purchase, billing, and subscription information.</td><td><a href="https://policies.google.com/privacy">Google Privacy Policy</a></td></tr>
 </tbody>
 </table>
@@ -358,7 +360,7 @@
 <p>For technical support, you can include the app version, Android version, and a description of the issue. Keep passwords, sign-in codes, and payment card details out of your message.</p>
 </section>
 <section aria-labelledby="sharing"><h2 id="sharing">16. Who may receive information</h2>
-<p>Google can receive information for sign-in, Firebase services, advertising, and purchases. The online map provider can receive information needed to deliver map content. Participating ad networks can receive identifiers, approximate location inferred from IP, and ad interactions for the purposes described in Section <a href="#advertising">11</a>.</p>
+<p>Google can receive information for sign-in, Firebase services, advertising, and purchases. The OpenStreetMap Foundation can receive tile requests and related technical information as described in <a href="#mapbox">Section 4</a>. Google provides Cloud Firestore for online account and leaderboard features. Participating ad networks can receive identifiers, approximate location inferred from IP, and ad interactions for the purposes described in Section <a href="#advertising">11</a>.</p>
 <p>Some providers can receive information directly from your device when their services are used. They may also process information for their own purposes under their privacy policies. We may disclose information when required by law or when lawful and reasonably necessary to address fraud, security incidents, or threats to users.</p>
 </section>
 <section aria-labelledby="retention"><h2 id="retention">17. Data retention</h2>
@@ -374,21 +376,23 @@
 </ol>
 <p>The request covers your Trip Ranker account and associated information we hold, such as your account profile, profile photo, and leaderboard entries, where present. Certain records may be retained where required or permitted by law, such as records needed for transactions, security, fraud prevention, or dispute resolution.</p>
 <p>To remove locally stored trips and settings, open Android Settings → Apps → Trip Ranker → Storage → Clear storage. Manage any active subscription separately in Google Play. If a provider holds information independently, you can also use the privacy contact or request process listed in that provider’s policy.</p>
+<p>We respond to verified requests within the time required by applicable law. If more time is allowed and needed, we will tell you.</p>
 <div class="actions"><a class="btn deletion-action" href="/trip-ranker/deletion-policy/">Deletion Instruction</a></div>
 </section>
 <section aria-labelledby="security"><h2 id="security">19. Information security</h2>
-<p>We use reasonable measures intended to protect information from unauthorized access, use, or disclosure. Android provides controls for managing app permissions. Google states that user data collected by the Google Mobile Ads SDK is encrypted in transit using TLS. <a href="https://developers.google.com/admob/android/privacy/play-data-disclosure">Google Mobile Ads data disclosure</a></p>
+<p>Trip Ranker uses Google Sign-In and Firebase Authentication for access to signed-in account features. Google uses TLS to protect Cloud Firestore reads and writes in transit and encrypts Firestore data at rest. Google also states that data collected by the Google Mobile Ads SDK is encrypted in transit using TLS. See <a href="https://firebase.google.com/docs/firestore/enterprise/server-side-encryption">Cloud Firestore encryption</a> and <a href="https://developers.google.com/admob/android/privacy/play-data-disclosure">Google Mobile Ads data disclosure</a>.</p>
 </section>
 <section aria-labelledby="children"><h2 id="children">20. Children’s privacy</h2>
-<p>Children’s privacy protections vary by jurisdiction. Where applicable law requires parental notice or consent, those requirements apply to the collection and use of children’s information.</p>
-<p>A parent or legal guardian can contact us to ask about a child’s information or request access, correction, or deletion where applicable. Email <a href="mailto:kcorporation70@gmail.com">kcorporation70@gmail.com</a> with the subject Children’s privacy request — Trip Ranker. We may verify the requester’s identity and authority before acting.</p>
+<p>Trip Ranker is intended for people aged 13 or older, and 16 or older in the European Economic Area. It is not directed to children below those ages, and we do not knowingly collect their personal information.</p>
+<p>If you are a parent or guardian and believe a child below the applicable age provided personal information, email <a href="mailto:kcorporation70@gmail.com">kcorporation70@gmail.com</a> with the subject “Children’s privacy request — Trip Ranker.” You may ask for access, correction or deletion where applicable. We may verify your identity and authority before acting.</p>
 </section>
 <section aria-labelledby="international"><h2 id="international">21. International data processing</h2>
-<p>Online service providers may process information outside your country of residence when you use features such as maps, sign-in, advertising, or diagnostics. Where applicable law requires safeguards for international transfers, those transfers are subject to the relevant requirements and provider arrangements.</p>
+<p>Online service providers may process information outside your country when you use maps, sign-in, ads or diagnostics. Where EEA transfer rules apply, the relevant legal safeguard depends on the destination and provider arrangement. For example, transfers may rely on an applicable adequacy decision or on Standard Contractual Clauses where in place. You can email <a href="mailto:kcorporation70@gmail.com">kcorporation70@gmail.com</a> for information about safeguards applicable to a transfer.</p>
 </section>
 <section aria-labelledby="gdpr"><h2 id="gdpr">22. Your privacy rights by region</h2>
 <p>European Economic Area and United Kingdom. Where the GDPR applies, we may process information to provide a requested service, with consent where required, for legitimate interests such as security and troubleshooting where permitted, or to comply with a legal obligation. You may have rights to access, correct, delete, restrict, or receive a copy of your data, object to processing, withdraw consent, or complain to your data protection authority.</p>
 <p>California. Where the California Consumer Privacy Act applies, you may have rights to know what personal information is collected or disclosed, access it, correct it, delete it, and opt out of qualifying sale or sharing for cross-context behavioral advertising. You also have the right to exercise applicable rights without discrimination.</p>
+<p>If applicable, disclosures to advertising partners for cross-context behavioral advertising may be treated as sharing under California law. You can request to opt out of sale or sharing by emailing <a href="mailto:kcorporation70@gmail.com?subject=California%20privacy%20opt-out">kcorporation70@gmail.com</a>. You can also review the in-app Privacy Options control when available, as described in <a href="#ump">Section 13</a>. Where the right applies, you can use the same email to request that we limit the use and disclosure of sensitive personal information, including precise geolocation.</p>
 <p>To submit a privacy request or appeal, email <a href="mailto:kcorporation70@gmail.com">kcorporation70@gmail.com</a>. We may ask for information needed to verify your identity and identify the records involved.</p>
 </section>
 <section aria-labelledby="changes"><h2 id="changes">23. Changes to this policy</h2>
