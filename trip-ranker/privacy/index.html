@@ -274,17 +274,18 @@
       <article class="legal-body">
 <section aria-labelledby="introduction"><h2 id="introduction">1. About this privacy policy</h2>
 <p>FT PVT. LIMITED publishes Trip Ranker and is the controller of personal information for the processing described in this policy where the GDPR applies. This policy explains how the app and its service providers use information when you record drives, set up a profile, sign in, use online features, or contact us. It also explains how to manage Android permissions, make advertising privacy choices, and request account deletion.</p>
+<p>FT PVT. LIMITED, [PLACEHOLDER: registered address], [PLACEHOLDER: country]</p>
 </section>
 <section aria-labelledby="information"><h2 id="information">2. Information we process</h2>
 <p>The information processed depends on the features you use, your permissions and privacy choices, your region, and the services enabled in the app.</p>
 <ul>
-<li>Guest profile and preferences. Guest setup asks you to choose a username and can record your avatar, vehicle type and make, country, preferred units, and driving goal. These choices configure your profile and personalize how the app displays trip information.</li>
-<li>Google sign-in. You can use core features as a guest. If you sign in with Google, Google Sign-In and Firebase Authentication support access to your Trip Ranker account and features such as the leaderboard.</li>
-<li>Profile photo. A profile photo is optional. During guest setup, you can select a built-in avatar. If you want to choose your own picture from your phone, sign in first and then use the picture picker in your profile.</li>
+<li>Guest profile and preferences. Guest setup asks you to choose a display name and can record your avatar, vehicle type and make, country, preferred units, and driving goal. These choices configure your profile and personalize how the app displays trip information.</li>
+<li>Google sign-in. You can use core features as a guest. If you sign in with Google, Google Sign-In and Firebase Authentication support access to your Trip Ranker account and features such as the leaderboard. When you sign in with Google, we receive your Google account identifier, email address and name to create and manage your Trip Ranker account.</li>
+<li>Profile photo. A profile photo is optional. During guest setup, you can select a built-in avatar. If you want to choose your own picture from your phone, sign in first and then use the picture picker in your profile. If you choose your own picture and join the leaderboard, the picture is stored online with your account in Cloud Firestore.</li>
 <li>Location and movement. GPS features can process approximate or precise location, coordinates, location accuracy, timestamps, and movement readings to provide trip information.</li>
 <li>Device and app information. Online services can receive technical information such as your IP address, device model, Android version, app version, app interactions, or diagnostic information, depending on the service.</li>
 <li>Identifiers and privacy choices. Depending on the service and your settings, the app or its providers can process installation identifiers, Android Advertising ID, notification tokens, and consent or opt-out selections.</li>
-<li>Purchases and support. Where paid features are offered, purchase information can include a product identifier, purchase token, and transaction or subscription status. If you contact us, we receive the information you choose to send.</li>
+<li>Purchases and support. If you buy paid features, purchase information can include a product identifier, purchase token, and transaction or subscription status. If you contact us, we receive the information you choose to send.</li>
 </ul>
 </section>
 <section aria-labelledby="location"><h2 id="location">3. GPS tracking and location permissions</h2>
@@ -297,6 +298,7 @@
 </section>
 <section aria-labelledby="local-storage"><h2 id="local-storage">5. Information stored on your device</h2>
 <p>Trip Ranker saves recorded drives, settings and preferences on your device so you can view them again. Clearing app storage or uninstalling may remove local trips and preferences.</p>
+<p>Recorded routes and trip details stay on your device and are not uploaded to our servers. For trip recording and ranking, only leaderboard information (display name, profile picture, country, driver type and driving score) is stored online.</p>
 <p>If you sign in and join the leaderboard, Trip Ranker stores leaderboard information online. Ranking uses your driving score and groups drivers by country and driver type. If you join the leaderboard, other drivers can see your chosen display name, profile picture and leaderboard scores. Your selected country is used to group rankings. Online account and leaderboard information is handled separately from the local copy of your drives. See <a href="#deletion">Section 18</a> to request deletion of information held online.</p>
 </section>
 <section aria-labelledby="network"><h2 id="network">6. Internet and network access</h2>
@@ -306,17 +308,18 @@
 <p>We use information to provide GPS tracking and maps, configure your profile, remember app preferences, support sign-in and account features, apply privacy choices, deliver notifications, and provide eligible purchases. Information can also be used to diagnose problems, understand app usage, deliver and measure ads, detect invalid ad traffic, handle support and privacy requests, and comply with applicable legal obligations.</p>
 </section>
 <section aria-labelledby="diagnostics"><h2 id="diagnostics">8. Firebase Analytics and diagnostics</h2>
-<p>Where enabled, Firebase Analytics can process app events, session information, and usage information to help us understand how people use Trip Ranker.</p>
-<p>Diagnostic information can include app version, Android version, device model, crash or error information, and performance measurements. Ad providers can also process diagnostics related to the operation of their SDKs. <a href="https://firebase.google.com/support/privacy">Firebase Privacy and Security</a></p>
+<p>Firebase Analytics processes app events, session information, and usage information to help us understand how people use Trip Ranker.</p>
+<p>Trip Ranker uses Firebase Crashlytics to report crashes and diagnose errors. Crashlytics processes crash traces, installation identifiers and app and device diagnostics.</p><p>Diagnostic information can include app version, Android version, device model, crash or error information, and performance measurements. Ad providers can also process diagnostics related to the operation of their SDKs. <a href="https://firebase.google.com/support/privacy">Firebase Privacy and Security</a></p>
 </section>
 <section aria-labelledby="notifications"><h2 id="notifications">9. Notifications and Firebase Cloud Messaging</h2>
 <p>Trip Ranker may ask for permission to show notifications, such as an update when a drive is scored. You can decline and continue using the app. To change your choice, open Android Settings → Apps → Trip Ranker → Notifications.</p>
-<p>Where push notifications are enabled through Firebase Cloud Messaging, the service can process an installation identifier and registration token to route messages to your app installation. <a href="https://firebase.google.com/docs/cloud-messaging">Firebase Cloud Messaging</a></p>
+<p>Trip Ranker uses Firebase Cloud Messaging for push notifications. The service processes an installation identifier and registration token to route messages to your app installation. <a href="https://firebase.google.com/docs/cloud-messaging">Firebase Cloud Messaging</a></p>
 </section>
 <section aria-labelledby="firebase"><h2 id="firebase">10. Firebase Remote Config</h2>
-<p>Where enabled, Firebase Remote Config can deliver app settings or change how a feature behaves without requiring an app update. It can use an installation identifier and technical information to deliver the applicable configuration. <a href="https://firebase.google.com/docs/remote-config">Firebase Remote Config</a></p>
+<p>Trip Ranker uses Firebase Remote Config to deliver app settings and change how a feature behaves without requiring an app update. It can use an installation identifier and technical information to deliver the applicable configuration. <a href="https://firebase.google.com/docs/remote-config">Firebase Remote Config</a></p>
 </section>
 <section aria-labelledby="advertising"><h2 id="advertising">11. Advertising and ad mediation</h2>
+<!-- We do not share your GPS coordinates or recorded routes with advertising providers. -->
 <p>Trip Ranker uses precise GPS readings and route information for trip recording and scoring. Approximate location inferred from an IP address in an ad request is a separate type of location information. See <a href="#ump">Section 13</a> to manage advertising privacy choices.</p>
 <p>Trip Ranker displays ads through Google Mobile Ads (AdMob). Where ad mediation is enabled, participating advertising networks can also supply ads. Which network serves an ad can depend on your region, ad availability, app configuration, and privacy choices.</p>
 <p>When an ad is requested, advertising providers can receive your Advertising ID where available, approximate location inferred from your IP address, and ad interactions such as impressions, taps, or video views. They can also process device and app information, diagnostics, and applicable consent signals. These providers use information to select and deliver ads, limit repeated ads, measure performance, and detect fraud or invalid traffic.</p>
@@ -330,10 +333,11 @@
 <tbody>
 <tr><th scope="row">Google Sign-In</th><td>Optional sign-in with a Google account</td><td>Google account identifier and basic profile details used to sign in.</td><td><a href="https://policies.google.com/privacy">Google Privacy Policy</a></td></tr>
 <tr><th scope="row">Firebase Authentication</th><td>Authenticate signed-in users and manage sessions</td><td>Account identifiers, sign-in credentials or tokens used by the service, and technical information such as IP address.</td><td><a href="https://firebase.google.com/support/privacy/">Firebase Privacy and Security</a></td></tr>
-<tr><th scope="row">Cloud Firestore</th><td>Store and retrieve online information for account and leaderboard features</td><td>Account-linked records and leaderboard information when those features are used.</td><td><a href="https://firebase.google.com/support/privacy/">Firebase Privacy and Security</a></td></tr>
+<tr><th scope="row">Cloud Firestore</th><td>Store and retrieve online information for account and leaderboard features</td><td>Account-linked records, profile picture and leaderboard information when those features are used.</td><td><a href="https://firebase.google.com/support/privacy/">Firebase Privacy and Security</a></td></tr>
 <tr><th scope="row">OpenStreetMap Foundation</th><td>Serve map tiles for trip and route maps</td><td>IP address, tile identifiers for the area displayed, and technical request information.</td><td><a href="https://osmfoundation.org/wiki/Privacy_Policy">OpenStreetMap Foundation Privacy Policy</a></td></tr>
 
 <tr><th scope="row">Firebase Analytics</th><td>App analytics and usage measurement</td><td>Usage events, app and device information, identifiers, and technical analytics data.</td><td><a href="https://firebase.google.com/support/privacy/">Firebase Privacy and Security</a></td></tr>
+<tr><th scope="row">Firebase Crashlytics</th><td>Crash reporting and error diagnosis</td><td>Crash traces, installation identifiers, app and device information, and diagnostics.</td><td><a href="https://firebase.google.com/support/privacy/">Firebase Privacy and Security</a></td></tr>
 <tr><th scope="row">Firebase Cloud Messaging</th><td>Push notifications and service messages</td><td>Firebase installation ID, notification token, app version, and delivery information.</td><td><a href="https://firebase.google.com/support/privacy/">Firebase Privacy and Security</a></td></tr>
 <tr><th scope="row">Firebase Remote Config</th><td>Remote app settings and feature configuration</td><td>Firebase installation ID and technical configuration requests.</td><td><a href="https://firebase.google.com/support/privacy/">Firebase Privacy and Security</a></td></tr>
 <tr><th scope="row">Google AdMob</th><td>Advertising, measurement, fraud prevention, and security</td><td>IP address, approximate location, app and advertising identifiers, interactions, and diagnostics.</td><td><a href="https://policies.google.com/privacy">Google Privacy Policy</a></td></tr>
@@ -343,7 +347,7 @@
 <tr><th scope="row">Mintegral</th><td>Ad delivery, measurement, attribution, and fraud prevention</td><td>Advertising or device identifiers, IP address, device and app information, and activity such as ad impressions, clicks, or installs.</td><td><a href="https://www.mintegral.com/en/privacy">Mintegral Privacy Policy</a></td></tr>
 <tr><th scope="row">Pangle</th><td>Ad delivery, personalization where permitted, measurement, and fraud prevention</td><td>Mobile advertising identifiers, IP address, device and app information, and ad interaction or measurement data.</td><td><a href="https://www.pangleglobal.com/privacy/privacy-policy">Pangle Privacy Policies</a></td></tr>
 <tr><th scope="row">Google User Messaging Platform</th><td>Consent collection and privacy-choice management</td><td>Consent status, privacy choices, IP address, and app and device information.</td><td><a href="https://policies.google.com/privacy">Google Privacy Policy</a></td></tr>
-<tr><th scope="row">Google Play (where offered)</th><td>Subscription and payment processing</td><td>Account, transaction, purchase, billing, and subscription information.</td><td><a href="https://policies.google.com/privacy">Google Privacy Policy</a></td></tr>
+<tr><th scope="row">Google Play</th><td>Subscription and payment processing</td><td>Account, transaction, purchase, billing, and subscription information.</td><td><a href="https://policies.google.com/privacy">Google Privacy Policy</a></td></tr>
 </tbody>
 </table>
 </div>
@@ -354,7 +358,7 @@
 <p>Changing your choices or deleting your Advertising ID can affect how ads are selected. You may still see ads. You can email <a href="mailto:kcorporation70@gmail.com">kcorporation70@gmail.com</a> with an advertising privacy request. <a href="https://developers.google.com/admob/android/privacy">Google UMP privacy guidance</a></p>
 </section>
 <section aria-labelledby="billing"><h2 id="billing">14. Google Play purchases and subscriptions</h2>
-<p>Where Trip Ranker offers paid features or subscriptions, Google Play processes the transaction and manages the subscription. Google may process payment and account information, purchase history, and information needed to protect the transaction.</p>
+<p>Trip Ranker offers paid features or subscriptions through Google Play, which processes the transaction and manages the subscription. Google may process payment and account information, purchase history, and information needed to protect the transaction.</p>
 <p>Trip Ranker can use a purchase token, product identifier, and transaction or subscription status to verify a purchase, enable paid features, or restore eligible access. You can review or manage subscriptions under Google Play → Payments &amp; subscriptions → Subscriptions. <a href="https://play.google.com/about/play-terms/">Google Play Terms of Service</a></p>
 </section>
 <section aria-labelledby="support"><h2 id="support">15. Support and privacy correspondence</h2>
@@ -374,7 +378,7 @@
 <p>To request deletion of your Trip Ranker account and associated online data:</p>
 <ol>
 <li>Email <a href="mailto:kcorporation70@gmail.com">kcorporation70@gmail.com</a> with the subject Trip Ranker account deletion.</li>
-<li>Include the email address linked to your Trip Ranker account and your username, if known.</li>
+<li>Include the email address linked to your Trip Ranker account and your display name, if known.</li>
 <li>We may reply to verify account ownership before processing your request. Keep passwords and verification codes out of the message.</li>
 </ol>
 <p>The request covers your Trip Ranker account and associated information we hold, such as your account profile, profile photo, and leaderboard entries, where present. Certain records may be retained where required or permitted by law, such as records needed for transactions, security, fraud prevention, or dispute resolution.</p>
@@ -403,6 +407,7 @@
 </section>
 <section aria-labelledby="contact"><h2 id="contact">24. Contact us</h2>
 <p>For privacy questions, complaints, or requests about your personal information, contact FT PVT. LIMITED at <a href="mailto:kcorporation70@gmail.com">kcorporation70@gmail.com</a>.</p>
+<p>FT PVT. LIMITED, [PLACEHOLDER: registered address], [PLACEHOLDER: country]</p>
 </section>
 </article>
     </div>
