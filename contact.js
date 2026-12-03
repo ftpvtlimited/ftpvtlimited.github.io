@@ -185,22 +185,22 @@ window.FT_APPS = [
     "id": "lock-me",
     "name": "Trip Ranker",
     "category": "Mobile app",
-    "status": "Coming soon",
+    "status": "Available on Google Play",
     "color": "purple",
     "icon": "grid",
-    "description": "A new app from FT PVT. LIMITED. More details coming soon.",
-    "intro": "Trip Ranker is in preparation. Features and store availability will be announced here.",
+    "description": "Record GPS trips and review your driving scores.",
+    "intro": "Use Trip Ranker to record drives, view your routes, and track your driving scores.",
     "features": [
       {
-        "title": "Coming soon",
-        "text": "More product details will be shared before launch."
+        "title": "GPS trip recording",
+        "text": "See your recorded routes, trip distance, and driving scores."
       }
     ],
     "privacySummary": "Review the app policy for location access, local settings, permissions and third-party services.",
     "privacyUrl": "/trip-ranker/privacy/",
     "pageUrl": "/trip-ranker/",
     "termsUrl": "/terms/",
-    "storeUrl": "",
+    "storeUrl": "https://play.google.com/store/apps/details?id=com.speed.meter.speedometer.odometer.gpsspeedometer.speedtracker.speedmeter",
     "appStoreUrl": ""
   },
   {
