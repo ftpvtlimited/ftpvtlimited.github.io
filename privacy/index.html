@@ -228,7 +228,7 @@
 
         <div class="policy-details">
           <span><strong>Publisher:</strong> FT PVT. LIMITED</span>
-          <span><strong>Last updated:</strong> 7 December 2026</span>
+          <span><strong>Last updated:</strong> 4 December 2026</span>
           <span>
             <strong>Privacy and account deletion email:</strong>
             <a href="mailto:kcorporation70@gmail.com">
@@ -280,8 +280,8 @@
 <p>The information processed depends on the features you use, your permissions and privacy choices, your region, and the services enabled in the app.</p>
 <ul>
 <li>Guest access. You can record and review drives without a Google account. Guest setup uses your chosen display name, avatar, vehicle type and make, country, preferred units and driving goal to personalize the app.</li>
-<li>Optional Google sign-in. If you sign in, Google Sign-In and Firebase Authentication identify your account and support online features such as the leaderboard. When you sign in with Google, we store your account email address, name, Firebase user ID and chosen display name online.</li>
-<li>Profile photo. You can use a built-in avatar. A custom photo is optional. If the photo picker offers camera or gallery options, you can choose whether to take a photo or select one already on your device.  An optional profile photo you add while signed in is stored online. See Section <a href="#local-storage">5</a> for what other signed-in users can see on the leaderboard.</li>
+<li>Optional Google sign-in. If you sign in, Google Sign-In and Firebase Authentication identify your account and support online features such as the leaderboard. Account information can include your email address, name, a Firebase user ID and a chosen display name (called a username in the account data).</li>
+<li>Profile photo. You can use a built-in avatar. A custom photo is optional. If the photo picker offers camera or gallery options, you can choose whether to take a photo or select one already on your device.  Signed-in photos can be stored in a private account record or made visible to other signed-in users through the leaderboard profile.</li>
 <li>Location and movement. GPS features can process approximate or precise location, coordinates, location accuracy, timestamps, and movement readings to provide trip information.</li>
 <li>Device and app information. Online services can receive technical information such as your IP address, device model, Android version, app version, app interactions, or diagnostic information, depending on the service.</li>
 <li>Identifiers and privacy choices. Depending on the service and your settings, the app or its providers can process installation identifiers, Android Advertising ID, notification tokens, and consent or opt-out selections.</li>
@@ -294,14 +294,14 @@
 <p>You can browse the app without granting location access. To record a route, grant location access and start a recording. Approximate location can reduce tracking accuracy. You can change your choice under Android Settings → Apps → Trip Ranker → Permissions → Location.</p>
 </section>
 <section aria-labelledby="mapbox"><h2 id="mapbox">4. Maps and online map services</h2>
-<p>Trip Ranker loads online map tiles for the area displayed in the app. The tile provider can receive your IP address, the requested tile identifiers and technical request information. Those tile identifiers can indicate the area displayed. Online map requests are separate from the recorded trip history stored on your device. See Section <a href="#local-storage">5</a> for trip storage.</p>
+<p>Trip Ranker loads online map tiles for the area displayed in the app. The tile provider can receive your IP address, the requested tile identifiers and technical request information. Those tile identifiers can indicate the area displayed. Loading map tiles and backing up a recorded route are separate operations. See Section <a href="#local-storage">5</a> for trip storage.</p>
 <p>OpenStreetMap Foundation Privacy Policy (<a href="https://osmfoundation.org/wiki/Privacy_Policy">https://osmfoundation.org/wiki/Privacy_Policy</a>)</p>
 <p>Mapbox Privacy Policy (<a href="https://www.mapbox.com/legal/privacy">https://www.mapbox.com/legal/privacy</a>)</p>
 </section>
 <section aria-labelledby="local-storage"><h2 id="local-storage">5. Information stored on your device</h2>
 <p>Trip Ranker saves recorded drives, settings and preferences on your device so you can view them again. Clearing app storage or uninstalling may remove local trips and preferences.</p>
 <p>Trip Ranker stores recorded routes and trip details on your device. Signed-in account and leaderboard features can store account and leaderboard information online.</p>
-<p>If you join the leaderboard, we store your driving score and ranking fields, including country and driver type, online. Other signed-in users can see leaderboard scores and the display name and photo made visible on the board. Online account and leaderboard information is handled separately from the local copy of your drives. See Section <a href="#deletion">18</a> to request deletion of information held online.</p>
+<p>If you join the leaderboard, ranking uses your driving score and groups drivers by country and driver type. Other signed-in drivers can see leaderboard scores and the display name and picture made visible on the board.  Your selected country is used to group rankings. Online account and leaderboard information is handled separately from the local copy of your drives. See Section <a href="#deletion">18</a> to request deletion of information held online.</p>
 </section>
 <section aria-labelledby="network"><h2 id="network">6. Internet and network access</h2>
 <p>Trip Ranker uses internet access for online features such as maps, sign-in, advertising, privacy messages, Firebase services, and Google Play purchases. The app can check whether a network is available before using an online feature. Services that respond to network requests may receive your IP address and other technical information needed for the request.</p>
@@ -329,9 +329,9 @@
 <section aria-labelledby="advertising-partners"><h2 id="advertising-partners">12. Third-Party Services</h2>
 <p>The table describes third-party services that may process information for Trip Ranker or under their own applicable terms and privacy practices. The table lists services integrated into Trip Ranker. Which providers receive information depends on the features you use, the settings in effect and which ad network handles a request.</p>
 <div class="provider-table" role="region" aria-label="Third-party services" tabindex="0"><table><thead><tr><th scope="col">Service</th><th scope="col">Purpose</th><th scope="col">Information That May Be Processed</th><th scope="col">Official Privacy Information</th></tr></thead><tbody>
-<tr><th scope="row">Google Sign-In</th><td>Optional sign-in with a Google account</td><td>Sign-in identifier and account details used to sign in, such as email address and name.</td><td>Google Privacy Policy (<a href="https://policies.google.com/privacy">https://policies.google.com/privacy</a>)</td></tr>
+<tr><th scope="row">Google Sign-In</th><td>Optional sign-in with a Google account</td><td>Sign-in identifier and basic profile details such as email and name, subject to the account-field check in Section <a href="#information">2</a>.</td><td>Google Privacy Policy (<a href="https://policies.google.com/privacy">https://policies.google.com/privacy</a>)</td></tr>
 <tr><th scope="row">Firebase Authentication</th><td>Authenticate signed-in users and manage sessions</td><td>Account identifiers, sign-in credentials or tokens used by the service, and technical information such as IP address.</td><td>Firebase Privacy and Security (<a href="https://firebase.google.com/support/privacy/">https://firebase.google.com/support/privacy/</a>)</td></tr>
-<tr><th scope="row">Cloud Firestore</th><td>Store and retrieve online information for account and leaderboard features</td><td>Account-linked records, profile picture and leaderboard information when those features are used.</td><td>Firebase Privacy and Security (<a href="https://firebase.google.com/support/privacy/">https://firebase.google.com/support/privacy/</a>)</td></tr>
+<tr><th scope="row">Cloud Firestore</th><td>Store and retrieve online information for account and leaderboard features</td><td>Account-linked records, profile picture and leaderboard information when those features are used. Trip details and GPS route points if you use an available trip backup feature.</td><td>Firebase Privacy and Security (<a href="https://firebase.google.com/support/privacy/">https://firebase.google.com/support/privacy/</a>)</td></tr>
 <tr><th scope="row">OpenStreetMap Foundation (where configured)</th><td>Serve map tiles for trip and route maps</td><td>IP address, tile identifiers for the area displayed, and technical request information.</td><td>OpenStreetMap Foundation Privacy Policy (<a href="https://osmfoundation.org/wiki/Privacy_Policy">https://osmfoundation.org/wiki/Privacy_Policy</a>)</td></tr>
 <tr><th scope="row">Mapbox (where configured)</th><td>Serve map tiles where configured</td><td>IP address, tile identifiers for the area displayed, and technical request information.</td><td>Mapbox Privacy Policy (<a href="https://www.mapbox.com/legal/privacy">https://www.mapbox.com/legal/privacy</a>)</td></tr>
 <tr><th scope="row">Firebase Analytics</th><td>App analytics and usage measurement</td><td>Usage events, app and device information, identifiers, and technical analytics data.</td><td>Firebase Privacy and Security (<a href="https://firebase.google.com/support/privacy/">https://firebase.google.com/support/privacy/</a>)</td></tr>
@@ -361,7 +361,7 @@
 <p>For technical support, you can include the app version, Android version, and a description of the issue. Keep passwords, sign-in codes, and payment card details out of your message.</p>
 </section>
 <section aria-labelledby="sharing"><h2 id="sharing">16. Who may receive information</h2>
-<p>Google can receive information for sign-in, Firebase services, advertising, and purchases. The map provider in use can receive tile requests and related technical information as described in Section <a href="#mapbox">4</a>. Google provides Cloud Firestore for online account and leaderboard features. Participating ad networks can receive identifiers, approximate location inferred from IP, and ad interactions for the purposes described in Section <a href="#advertising">11</a>.</p>
+<p>Google can receive information for sign-in, Firebase services, advertising, and purchases. The map provider in use can receive tile requests and related technical information as described in Section <a href="#mapbox">4</a>. Google provides Cloud Firestore for online account and leaderboard features, and for trip backup where that feature is available and used. Participating ad networks can receive identifiers, approximate location inferred from IP, and ad interactions for the purposes described in Section <a href="#advertising">11</a>.</p>
 <p>Some providers can receive information directly from your device when their services are used. They may also process information for their own purposes under their privacy policies. We may disclose information when required by law or when lawful and reasonably necessary to address fraud, security incidents, or threats to users.</p>
 </section>
 <section aria-labelledby="retention"><h2 id="retention">17. Data retention</h2>
@@ -376,9 +376,8 @@
 <li>Include the email address linked to your Trip Ranker account and your display name, if known.</li>
 <li>We may reply to verify account ownership before processing your request. Keep passwords and verification codes out of the message.</li>
 </ol>
-<p>You can request deletion of your Trip Ranker sign-in account and associated information we hold, including the account profile, stored photos and leaderboard entries.  Certain records may be retained where required or permitted by law, such as records needed for transactions, security, fraud prevention, or dispute resolution.</p>
+<p>You can request deletion of your Trip Ranker sign-in account and associated information we hold, including the account profile, stored photos and leaderboard entries. If you used cloud backup, include a request to remove those saved trip copies and GPS route points.  Certain records may be retained where required or permitted by law, such as records needed for transactions, security, fraud prevention, or dispute resolution.</p>
 <p>If you use the app as a guest, you do not need an online account deletion request to clear guest trips and settings on your device. To remove locally stored trips and settings, open Android Settings → Apps → Trip Ranker → Storage → Clear storage. Manage any active subscription separately in Google Play. If a provider holds information independently, you can also use the privacy contact or request process listed in that provider’s policy.</p>
-<p>We process verified account deletion requests within 45 days. If applicable law requires a shorter deadline, we follow that deadline.</p>
 <div class="actions"><a class="btn deletion-action" href="/trip-ranker/deletion-policy/">Deletion Instruction</a></div>
 </section>
 <section aria-labelledby="security"><h2 id="security">19. Information security</h2>
