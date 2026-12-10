@@ -572,4 +572,6 @@ window.FT_APPS = [
   }
 ,
 {"intro":"Browse cheat codes, mission guides and an in-game map. Save your progress on your Android device.","description":"Browse cheat codes, mission guides and an in-game map. Save your progress on your Android device.","id":"gta-6-cheatcodes-map-missions","privacyUrl":"/gta-6-cheatcodes-map-missions/privacy/","appStoreUrl":"","name":"GTA 6 Cheat Codes & Map Guide","privacySummary":"Progress is stored on your device. See the privacy policy for Firebase services and data deletion.","storeUrl":"","icon":"grid","category":"Games","pageUrl":"/gta-6-cheatcodes-map-missions/","color":"purple"}
+,
+{"icon":"grid","privacySummary":"Files are processed on your device. The policy covers permissions, Firebase Analytics, advertising and optional Google Play purchases.","description":"Compress, resize, convert and crop images, compress videos, create PDFs from photos and remove photo metadata on Android.","category":"Tools","pageUrl":"/smallify/","color":"purple","storeUrl":"","name":"Smallify: Image Compressor","id":"smallify","privacyUrl":"/smallify/privacy/","intro":"Compress, resize, convert and crop images, compress videos, create PDFs from photos and remove photo metadata on Android.","appStoreUrl":""}
 ];
