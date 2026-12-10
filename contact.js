@@ -571,5 +571,5 @@ window.FT_APPS = [
     "appStoreUrl": ""
   }
 ,
-{"intro":"Browse cheat codes, mission guides and an in-game map. Save your progress on your Android device.","description":"Browse cheat codes, mission guides and an in-game map. Save your progress on your Android device.","id":"gta-6-cheatcodes-map-missions","privacyUrl":"/gta-6-cheatcodes-map-missions/privacy/","appStoreUrl":"","name":"GTA 6 CheatCodes Map & Missions","privacySummary":"Progress is stored on your device. See the privacy policy for Firebase services and data deletion.","storeUrl":"","icon":"grid","category":"Games","pageUrl":"/gta-6-cheatcodes-map-missions/","color":"purple"}
+{"intro":"Browse cheat codes, mission guides and an in-game map. Save your progress on your Android device.","description":"Browse cheat codes, mission guides and an in-game map. Save your progress on your Android device.","id":"gta-6-cheatcodes-map-missions","privacyUrl":"/gta-6-cheatcodes-map-missions/privacy/","appStoreUrl":"","name":"GTA 6 Cheat Codes & Map Guide","privacySummary":"Progress is stored on your device. See the privacy policy for Firebase services and data deletion.","storeUrl":"","icon":"grid","category":"Games","pageUrl":"/gta-6-cheatcodes-map-missions/","color":"purple"}
 ];
