@@ -574,4 +574,37 @@ window.FT_APPS = [
 {"intro":"Browse cheat codes, mission guides and an in-game map. Save your progress on your Android device.","description":"Browse cheat codes, mission guides and an in-game map. Save your progress on your Android device.","id":"gta-6-cheatcodes-map-missions","privacyUrl":"/gta-6-cheatcodes-map-missions/privacy/","appStoreUrl":"","name":"GTA 6 Cheat Codes & Map Guide","privacySummary":"Progress is stored on your device. See the privacy policy for Firebase services and data deletion.","storeUrl":"","icon":"grid","category":"Games","pageUrl":"/gta-6-cheatcodes-map-missions/","color":"purple"}
 ,
 {"icon":"grid","privacySummary":"Files are processed on your device. The policy covers permissions, Firebase Analytics, advertising and optional Google Play purchases.","description":"Compress, resize, convert and crop images, compress videos, create PDFs from photos and remove photo metadata on Android.","category":"Tools","pageUrl":"/smallify/","color":"purple","storeUrl":"","name":"Smallify: Image Compressor","id":"smallify","privacyUrl":"/smallify/privacy/","intro":"Compress, resize, convert and crop images, compress videos, create PDFs from photos and remove photo metadata on Android.","appStoreUrl":""}
+,
+{
+  "id": "saudi-driving-test-tareeq",
+  "name": "Saudi Driving Test: Tareeq",
+  "category": "Education",
+  "status": "Coming soon",
+  "platform": "Android",
+  "color": "green",
+  "icon": "grid",
+  "description": "Prepare for the Saudi driving licence theory test with practice quizzes, mock exams and road-sign questions that work offline.",
+  "intro": "Study for the Saudi driving licence theory test on your Android phone. Practise by topic, sit timed mock exams and review the questions you got wrong — all without an account or an internet connection.",
+  "features": [
+    {
+      "title": "Practice by topic",
+      "text": "Work through practice quizzes by topic. Every question, road sign and explanation is stored inside the app, so it works fully offline."
+    },
+    {
+      "title": "Timed mock exams",
+      "text": "Sit mock exams that follow the current exam format — number of questions, pass mark and time limit — and keep a history of your last 20 results."
+    },
+    {
+      "title": "Learn from mistakes",
+      "text": "Review your wrong-answer list and skipped questions, track your best mock result, and choose your language and theme."
+    }
+  ],
+  "note": "Coming soon. Store availability will be confirmed at release. A study aid for the theory test. Check the official requirements with the licensing authority before your exam.",
+  "privacySummary": "No account, no sign-in, no device permissions, no ads, no analytics and no purchases. Your answers, scores and settings stay on your phone. Firebase Remote Config only checks whether the exam format has changed.",
+  "privacyUrl": "/saudi-driving-test-tareeq/privacy/",
+  "pageUrl": "/saudi-driving-test-tareeq/",
+  "termsUrl": "/terms/",
+  "storeUrl": "",
+  "appStoreUrl": ""
+}
 ];
