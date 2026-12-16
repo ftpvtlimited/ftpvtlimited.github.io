@@ -600,7 +600,7 @@ window.FT_APPS = [
     }
   ],
   "note": "Coming soon. Store availability will be confirmed at release. A study aid for the theory test. Check the official requirements with the licensing authority before your exam.",
-  "privacySummary": "No account, no sign-in, no device permissions, no ads, no analytics and no purchases. Your answers, scores and settings stay on your phone. Firebase Remote Config only checks whether the exam format has changed.",
+  "privacySummary": "No account, no sign-in and no purchases. Your answers, scores and settings stay on your phone. Google AdMob shows ads and may process device and advertising information; Firebase Remote Config checks for exam-format updates.",
   "privacyUrl": "/saudi-driving-test-tareeq/privacy/",
   "pageUrl": "/saudi-driving-test-tareeq/",
   "termsUrl": "/terms/",
