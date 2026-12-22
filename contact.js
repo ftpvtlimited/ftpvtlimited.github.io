@@ -539,37 +539,7 @@ window.FT_APPS = [
     "storeUrl": "",
     "appStoreUrl": ""
   },
-  {
-    "id": "emoji-battery",
-    "name": "Emoji Battery",
-    "category": "Personalization",
-    "status": "Coming soon",
-    "color": "orange",
-    "icon": "grid",
-    "description": "Customize your battery display and status bar with emoji styles, stickers and animated pets.",
-    "intro": "Choose decorative battery icons, save styles and configure supported visibility rules and gesture shortcuts.",
-    "features": [
-      {
-        "title": "Battery and status-bar styles",
-        "text": "Choose icons, colors, sizes and supported display settings."
-      },
-      {
-        "title": "Animated pets",
-        "text": "Personalize your screen with supported pet decorations and movement settings."
-      },
-      {
-        "title": "Visibility and shortcuts",
-        "text": "Configure app-specific hiding rules and supported gesture shortcuts."
-      }
-    ],
-    "note": "Decorative battery effects are visual customizations and should not be relied on as measurements of battery capacity, health or charge.",
-    "privacySummary": "Customization settings use local storage. Google advertising, analytics, diagnostics and other services may process information online. Read the policy for Accessibility, overlays and privacy choices.",
-    "privacyUrl": "/emoji-battery/privacy/",
-    "pageUrl": "/emoji-battery/",
-    "termsUrl": "/terms/",
-    "storeUrl": "",
-    "appStoreUrl": ""
-  }
+  {"id":"emoji-battery","name":"Emoji Battery (Pawbar)","category":"Personalization","status":"Coming soon","color":"orange","icon":"grid","description":"Customize your battery indicator and status bar with emoji, stickers, virtual pets, dynamic island decorations and charging effects.","intro":"Personalize your Android screen with battery icons, animated stickers, virtual pets, and charging effects.","features":[{"title":"Battery and status-bar styles","text":"Customize battery indicators, colors and backgrounds."},{"title":"Virtual pets and effects","text":"Choose stickers, pets, dynamic island decorations and charging effects."},{"title":"Display controls","text":"Choose positions and apps where decorations are hidden."}],"note":"Decorative battery effects are visual customizations and should not be relied on as measurements of battery capacity, health or charge.","privacySummary":"The policy covers local customization, Accessibility, artwork downloads and Firebase services.","privacyUrl":"/emoji-battery/privacy/","pageUrl":"/emoji-battery/","termsUrl":"/terms/","storeUrl":"","appStoreUrl":""}
 ,
 {"intro":"Browse cheat codes, mission guides and an in-game map. Save your progress on your Android device.","description":"Browse cheat codes, mission guides and an in-game map. Save your progress on your Android device.","id":"gta-6-cheatcodes-map-missions","privacyUrl":"/gta-6-cheatcodes-map-missions/privacy/","appStoreUrl":"","name":"GTA 6 Cheat Codes & Map Guide","privacySummary":"Progress is stored on your device. See the privacy policy for Firebase services and data deletion.","storeUrl":"","icon":"grid","category":"Games","pageUrl":"/gta-6-cheatcodes-map-missions/","color":"purple"}
 ,
